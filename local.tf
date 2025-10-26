@@ -5,6 +5,6 @@ locals {
     Terraform   = true
   }
   common_name_suffix = "${var.project}-${var.environment}"
-  vpc_id             = data.aws_ssm_parameter.vpc_id
+  # vpc_id             = data.aws_ssm_parameter.vpc_id
 
 }
