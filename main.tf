@@ -10,6 +10,6 @@ resource "aws_security_group" "main" {
 
   }
   tags = merge(local.common_tags,
-    { Name = "${local.common_name_suffix}- ${var.project}" }
+    { Name = "${local.common_name_suffix}- ${var.sg_name}" }
   )
 }
